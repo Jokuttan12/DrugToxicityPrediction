@@ -1,0 +1,24 @@
+# Virtual environments
+.venv/
+venv/
+venv310/
+
+# Dataset & model data (too large for git)
+data/
+*.pt
+
+# Cached files
+__pycache__/
+*.pyc
+
+# Output directories
+predictions/
+grad_jsons/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# IDE
+.vscode/
+.idea/

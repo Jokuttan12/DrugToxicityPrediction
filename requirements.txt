@@ -1,0 +1,8 @@
+torch>=1.13.1
+torchvision
+torch-geometric
+rdkit-pypi
+scikit-learn
+pandas
+numpy
+tqdm
